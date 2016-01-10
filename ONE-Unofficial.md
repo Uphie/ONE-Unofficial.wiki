@@ -1,0 +1,45 @@
+
+# ONE-Unofficial
+An unofficial app of **ONE**（中文：一个）, which I like more and think is better.
+
+ONE is a digital magazine created by Hanhan (**http://wufazhuce.com/**).
+
+I am impressed by ONE when I first time see it. It's beautiful UI and fresh contents moved me. Later, it changed ,brought more ads,and UI made me a little disappointed. And then I decided to write another ONE, I removed ads and redesigned part of UI.
+  
+Screenshots
+-----------
+![Welcome](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-5.png)
+
+![Home](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-1.png) 
+![Article](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-2.png)
+
+![Question](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-3.png) 
+![Thing](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-4.png)
+
+Library
+-----------
+* [butterknife](https://github.com/JakeWharton/butterknife)
+*  [android-async-http](https://github.com/loopj/android-async-http)
+* [universal-image-loader](https://github.com/nostra13/Android-Universal-Image-Loader)
+
+Third-Party Service
+---------
+* Umeng analytics sdk
+* Facebook share sdk
+
+Versions
+----------
+* 2016-1-8 From this ONE starts to be named by date. It updates new package name, fixs a bug of a overlapping interfaces, and gives up a funtion of double tapping screen to "like". 
+
+Download
+-----------
+* [Download link](http://www.pgyer.com/vnS3)
+* Qrcode
+  
+  ![Qrcode for download](http://static.pgyer.com/app/qrcode/vnS3)
+
+Contact
+------------
+* Email: uphie7@gmail.com
+* Weibo: http://weibo.com/u/5737193521
+* Twitter: https://twitter.com/UphieElis
