@@ -19,8 +19,9 @@ Screenshots
 Library
 -----------
 * [butterknife](https://github.com/JakeWharton/butterknife)
-*  [android-async-http](https://github.com/loopj/android-async-http)
-* [universal-image-loader](https://github.com/nostra13/Android-Universal-Image-Loader)
+* [android-async-http](https://github.com/loopj/android-async-http)
+* [fresco](https://github.com/facebook/fresco)
+* [paper](https://github.com/pilgr/Paper)
 
 Third-Party Service
 ---------
@@ -29,6 +30,7 @@ Third-Party Service
 
 Versions
 ----------
+* 2016-1-20 ONE added image cache and data cache using [fresco](https://github.com/facebook/fresco) and [paper](https://github.com/pilgr/Paper). And it's first time to use paper,a great library but with a lack of cache-expire,and I have to deal with cache-expire myself. It's comming with a feedback function in next version.
 * 2016-1-8 From this ONE starts to be named by date. It updates new package name, fixs a bug of a overlapping interfaces, and gives up a funtion of double tapping screen to "like". 
 
 Download
