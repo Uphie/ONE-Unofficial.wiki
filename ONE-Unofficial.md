@@ -8,7 +8,6 @@ I am impressed by ONE when I first time see it. It's beautiful UI and fresh cont
   
 Screenshots
 -----------
-![Welcome](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-5.png)
 
 ![Home](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-1.png) 
 ![Article](https://github.com/Uphie/ONE-Unofficial/blob/master/Screenshots/screenshot-2.png)
