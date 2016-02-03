@@ -33,6 +33,8 @@ Third-Party Service
 
 Versions
 ----------
+* 2016-2-3  It adds left-slide-refresh function for "Home","Article","Question" and "Thing". And it will be more perfect in details in next version.
+
 * 2016-1-26 In "Personal", ONE adds "About","Share to friends","Feedback","Comment" and auto update function. And It's coming with a left-slide-refresh function in next version.
 
 * 2016-1-20 ONE added image cache and data cache using [fresco](https://github.com/facebook/fresco) and [paper](https://github.com/pilgr/Paper). And it's first time to use paper,a great library but with a lack of cache-expire,and I have to deal with cache-expire myself. It's comming with a feedback function in next version.
