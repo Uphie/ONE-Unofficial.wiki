@@ -4,7 +4,8 @@ An unofficial app of **ONE**（中文：一个）, which I like more and think i
 
 ONE is a digital magazine created by Hanhan (**http://wufazhuce.com/**).
 
-I am impressed by ONE when I first time see it. It's beautiful UI and fresh contents moved me. Later, it changed ,brought more ads,and UI made me a little disappointed. And then I decided to write another ONE, I removed ads and redesigned part of UI.
+I am impressed by ONE when I first time see it. Its beautiful UI and fresh contents moved me. Later, it changed ,brought more ads,and UI made me a little disappointed. And then I decided to write another ONE, I removed ads and redesigned part of UI.
+
   
 Screenshots
 -----------
@@ -32,6 +33,8 @@ Third-Party Service
 
 Versions
 ----------
+* 2016-2-3  It fixes several bugs in this version.  It is bared that this project isn't much of good and cannot satisfy many requirements for logic or user experience. I'm hoping for your intelligence :)
+
 * 2016-2-3  It adds left-slide-refresh function for "Home","Article","Question" and "Thing". And it will be more perfect in details in next version.
 
 * 2016-1-26 In "Personal", ONE adds "About","Share to friends","Feedback","Comment" and auto update function. And It's coming with a left-slide-refresh function in next version.
