@@ -33,7 +33,7 @@ Third-Party Service
 
 Versions
 ----------
-* 2016-2-3  It fixes several bugs in this version.  It is bared that this project isn't much of good and cannot satisfy many requirements for logic or user experience. I'm hoping for your intelligence :)
+* 2016-2-19  It fixes several bugs in this version.  It is bared that this project isn't much of good and cannot satisfy many requirements for logic or user experience. I'm hoping for your intelligence :)
 
 * 2016-2-3  It adds left-slide-refresh function for "Home","Article","Question" and "Thing". And it will be more perfect in details in next version.
 
